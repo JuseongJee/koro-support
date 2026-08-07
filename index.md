@@ -23,7 +23,9 @@ Koro(ころ)는 iCloud 사진 보관함에서 예년 같은 시기에 찍은 사
 
 **제 사진이 어디로 갑니까**
 
-기기 밖으로 나가지 않습니다. Koro 에는 서버도 계정도 없고, 사진 원본을 복사하거나 저장하지 않습니다. 자세한 내용은 [개인정보처리방침](privacy/)에 있습니다.
+사진은 기기 밖으로 나가지 않습니다. Koro 에는 서버도 계정도 없고, 사진 원본을 복사하거나 저장하지 않습니다.
+
+한 가지 예외가 있습니다. 사진에 촬영 위치가 담겨 있으면 지역 이름을 찾기 위해 그 좌표를 Apple 지도 서비스에 보냅니다. 이 처리는 Apple 이 하며, Koro 를 만든 쪽은 결과로 받은 지역 이름만 쓰고 좌표를 수집하거나 보관하지 않습니다. 자세한 내용은 [개인정보처리방침](privacy/)에 있습니다.
 
 ---
 
@@ -47,4 +49,6 @@ The photo has no location attached, or the place name is still being looked up. 
 
 **Where do my photos go**
 
-Nowhere. Koro has no server and no account, and never copies or uploads your originals. See the [Privacy Policy](privacy/en.html) for details.
+Your photos stay on your device. Koro has no server and no account, and never copies or uploads your originals.
+
+There is one exception. If a photo carries location data, the coordinates are sent to Apple's map service to look up a place name. Apple handles that lookup; Koro's developer only uses the resulting place name and neither collects nor stores the coordinates. See the [Privacy Policy](privacy/en.html) for details.
