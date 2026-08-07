@@ -1,0 +1,70 @@
+{%- comment -%}
+언어는 경로로 정합니다. 방침 게시본은 sync-privacy-to-site.sh 가 생성하는데,
+그 머리말이 4줄이라는 전제가 발행 전 게이트와 최종 검증의 `tail -n +5` 에 박혀 있어
+front matter 에 lang 을 더하면 그 대조가 전부 어긋납니다.
+{%- endcomment -%}
+{%- assign page_lang = 'ko' -%}
+{%- if page.url contains '/en' -%}{%- assign page_lang = 'en' -%}{%- endif -%}
+<!DOCTYPE html>
+<html lang="{{ page.lang | default: page_lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title | default: site.title }}</title>
+<style>
+  :root {
+    --fg: #1c1c1e;
+    --fg-dim: #636366;
+    --bg: #ffffff;
+    --rule: #e5e5ea;
+    --link: #0a62c2;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --fg: #f2f2f7;
+      --fg-dim: #9a9aa0;
+      --bg: #1c1c1e;
+      --rule: #38383a;
+      --link: #6cb0ff;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 3rem 1.25rem 5rem;
+    background: var(--bg);
+    color: var(--fg);
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Segoe UI", sans-serif;
+    font-size: 17px;
+    line-height: 1.75;
+    word-break: keep-all;
+    overflow-wrap: break-word;
+  }
+  main { max-width: 38rem; margin: 0 auto; }
+  h2 {
+    margin: 2.75rem 0 0.75rem;
+    font-size: 1.3rem;
+    line-height: 1.4;
+    letter-spacing: -0.01em;
+  }
+  main > h2:first-child { margin-top: 0; }
+  h3 {
+    margin: 2rem 0 0.5rem;
+    font-size: 1.05rem;
+    color: var(--fg-dim);
+    font-weight: 600;
+  }
+  p { margin: 0.75rem 0; }
+  ul { padding-left: 1.25rem; }
+  li { margin: 0.35rem 0; }
+  a { color: var(--link); text-decoration: underline; text-underline-offset: 0.15em; }
+  hr { margin: 3.5rem 0; border: 0; border-top: 1px solid var(--rule); }
+  strong { font-weight: 600; }
+</style>
+</head>
+<body>
+<main>
+{{ content }}
+</main>
+</body>
+</html>
