@@ -6,7 +6,7 @@ title: Privacy Policy
 
 Koro does not collect your personal information. This app has no servers of its own, no accounts, no advertising, and no usage analytics.
 
-Effective date: 2026-08-17
+Effective date: 2026-12-22
 
 ## Photo Library
 
@@ -20,7 +20,7 @@ When a photo carries a capture location, Koro sends those coordinates to Apple's
 
 ## iCloud
 
-Your hidden-region list and place-name cache are stored in your own iCloud account and shared only between devices signed in to that account. The developer cannot see them. Every feature of the app works the same if you do not use iCloud.
+Your hidden-region list and place-name cache are stored in your own iCloud account and shared only between devices signed in to that account. The place-name cache holds the names of the places where your photos were taken and the area, roughly 1 km across, that each place falls in. It does not hold exact coordinates. The developer cannot see any of this. Every feature of the app works the same if you do not use iCloud.
 
 ## In-App Purchase
 
@@ -31,11 +31,12 @@ Some features in Koro can be unlocked with a one-time purchase inside the app. P
 Koro stores the following on your device only.
 
 - App settings such as the last time window you viewed and the appearance mode
-- A cache of place names resolved from coordinates
 - A cache of photo query results
 - Whether a purchased feature is unlocked
 
-This data is removed when you delete the app. You can also clear the place-name cache yourself from the Cache section in Settings.
+Your hidden-region list and place-name cache are stored both on your device and in iCloud.
+
+Data stored on your device is removed when you delete the app. You can also clear the place-name cache on your device yourself from the Cache section in Settings. Koro does not delete the iCloud copy when this happens, so it may remain in iCloud after you clear the cache or delete the app.
 
 ## Third Parties
 
